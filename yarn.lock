@@ -9815,7 +9815,7 @@ __metadata:
     tailwindcss: 4.3.5
     typescript: "npm:@typescript/typescript6@6.0.2"
     typescript-eslint: ^8.74.0
-    vite: 8.3.8
+    vite: 8.4.0
   languageName: unknown
   linkType: soft
 
@@ -10573,7 +10573,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:8.5.33, postcss@npm:^8.5.25, postcss@npm:^8.5.32, postcss@npm:^8.5.33":
+"postcss@npm:8.5.33, postcss@npm:^8.5.25, postcss@npm:^8.5.33":
   version: 8.5.33
   resolution: "postcss@npm:8.5.33"
   dependencies:
@@ -11065,7 +11065,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rolldown@npm:~1.2.16, rolldown@npm:~1.2.18":
+"rolldown@npm:~1.2.16":
   version: 1.2.19
   resolution: "rolldown@npm:1.2.19"
   dependencies:
@@ -12847,64 +12847,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:8.3.8":
-  version: 8.3.8
-  resolution: "vite@npm:8.3.8"
-  dependencies:
-    fsevents: ~2.3.3
-    lightningcss: ^1.33.0
-    picomatch: ^4.0.7
-    postcss: ^8.5.32
-    rolldown: ~1.2.18
-    tinyglobby: ^0.2.17
-  peerDependencies:
-    "@types/node": ^20.19.0 || >=22.12.0
-    "@vitejs/devtools": ^0.7.1 || ^0.8.0
-    esbuild: ^0.27.0 || ^0.28.0
-    jiti: ">=1.21.0"
-    less: ^4.0.0
-    sass: ^1.70.0
-    sass-embedded: ^1.70.0
-    stylus: ">=0.54.8"
-    sugarss: ^5.0.0
-    terser: ^5.16.0
-    tsx: ^4.8.1
-    yaml: ^2.4.2
-  dependenciesMeta:
-    fsevents:
-      optional: true
-  peerDependenciesMeta:
-    "@types/node":
-      optional: true
-    "@vitejs/devtools":
-      optional: true
-    esbuild:
-      optional: true
-    jiti:
-      optional: true
-    less:
-      optional: true
-    sass:
-      optional: true
-    sass-embedded:
-      optional: true
-    stylus:
-      optional: true
-    sugarss:
-      optional: true
-    terser:
-      optional: true
-    tsx:
-      optional: true
-    yaml:
-      optional: true
-  bin:
-    vite: bin/vite.js
-  checksum: 6ab003a13a9118bb935a2cd1898d442544bdefc55a498e944b5fc99e862ed54965dfc9df950c9c7f966a7c5db20b07afbcc306fd1be439f7c1f3bdd21b0c9cbc
-  languageName: node
-  linkType: hard
-
-"vite@npm:^8.3.8":
+"vite@npm:8.4.0, vite@npm:^8.3.8":
   version: 8.4.0
   resolution: "vite@npm:8.4.0"
   dependencies:
