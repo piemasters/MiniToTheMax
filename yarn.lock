@@ -6006,9 +6006,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cypress@npm:16.3.0":
-  version: 16.3.0
-  resolution: "cypress@npm:16.3.0"
+"cypress@npm:16.4.0":
+  version: 16.4.0
+  resolution: "cypress@npm:16.4.0"
   dependencies:
     "@cypress/request": ^4.0.0
     "@cypress/xvfb": ^1.2.4
@@ -6051,7 +6051,7 @@ __metadata:
     yauzl: ^3.3.1
   bin:
     cypress: bin/cypress
-  checksum: f5c6d4a01d76f810621ad2381e9aa221682a5bacef446ffe4c70ef356c406e824409c20d22dee632343627a5902e88ba892506138d2574c81f6cb7f41820107f
+  checksum: f22697d2d5d30ddf1d5f5dbe4c283fc6ccd4578935fb8b8aeebcd85dd6245803c5437dc7c446a2f26cfa4d504d1bcfc1eb2763a924c9fec36cb3bc66a0adefd4
   languageName: node
   linkType: hard
 
@@ -9789,7 +9789,7 @@ __metadata:
     "@typescript/native": "npm:typescript@7.0.2"
     astro: 7.4.13
     axe-core: 4.14.1
-    cypress: 16.3.0
+    cypress: 16.4.0
     cypress-axe: 1.7.0
     disqus-react: 1.1.7
     eslint: 10.15.0
