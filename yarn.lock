@@ -10040,7 +10040,7 @@ __metadata:
     react-photoswipe-gallery: 4.1.2
     sharp: 0.35.6
     start-server-and-test: 3.0.13
-    storybook: 10.6.9
+    storybook: 10.6.10
     tailwindcss: 4.3.5
     typescript: "npm:@typescript/typescript6@6.0.2"
     typescript-eslint: ^8.74.0
@@ -12120,9 +12120,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"storybook@npm:10.6.9":
-  version: 10.6.9
-  resolution: "storybook@npm:10.6.9"
+"storybook@npm:10.6.10":
+  version: 10.6.10
+  resolution: "storybook@npm:10.6.10"
   dependencies:
     "@storybook/global": ^5.0.0
     "@storybook/icons": ^2.0.2
@@ -12154,7 +12154,7 @@ __metadata:
       optional: true
   bin:
     storybook: ./dist/bin/dispatcher.js
-  checksum: 470f7708187b6b62d62cb7e8dce9e1de060808baa0fa177d32da359d20fab6f1da528467628895fbfba2f129368933639e268f9b1775d71934a7818729b0d72a
+  checksum: 78413f44e24e8ee8801dd63afc24e5f02dde0ff70b7c6eafd0cc81e2e529147de98f2dcc1d58495909883d6951cb4a06e4947af4f5f8d927691cfb1ad95a4db7
   languageName: node
   linkType: hard
 
