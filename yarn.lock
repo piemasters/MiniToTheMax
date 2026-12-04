@@ -3424,24 +3424,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/addon-docs@npm:10.6.9":
-  version: 10.6.9
-  resolution: "@storybook/addon-docs@npm:10.6.9"
+"@storybook/addon-docs@npm:10.6.10":
+  version: 10.6.10
+  resolution: "@storybook/addon-docs@npm:10.6.10"
   dependencies:
     "@mdx-js/react": ^3.0.0
     "@storybook/icons": ^2.0.2
-    "@storybook/react-dom-shim": 10.6.9
+    "@storybook/react-dom-shim": 10.6.10
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     ts-dedent: ^2.0.0
     unplugin: ^2.3.5
   peerDependencies:
     "@types/react": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    storybook: ^10.6.9
+    storybook: ^10.6.10
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: c4f7f646b99b2ce81753a3f5b4394dd2b5981cad1980e291f5c17ef8da5aaa6875b94cf4fb5d641ff64e29f235db83d26fb03ca6ee31bb8040f335adb6dc1cbf
+  checksum: e7296948bca72dcb058430f30b167ba56082e2e3d10a8d305aa2399e584669c19a84de0ee6e642aa8999f5d447360025ac06ce577128281b6260e10b8faa604f
   languageName: node
   linkType: hard
 
@@ -3489,6 +3489,24 @@ __metadata:
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
   checksum: 0a92288fccc307e70b6852e266501252fa9bba8450eaffb55be7923bfd9e92723f0139a84e40a300f3fe3a12fd143e5cd272d1eb1e45a55056b8a8ab6da7bbfa
+  languageName: node
+  linkType: hard
+
+"@storybook/react-dom-shim@npm:10.6.10":
+  version: 10.6.10
+  resolution: "@storybook/react-dom-shim@npm:10.6.10"
+  peerDependencies:
+    "@types/react": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+    "@types/react-dom": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+    react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+    storybook: ^10.6.10
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+    "@types/react-dom":
+      optional: true
+  checksum: abcc6a16b8e0ace9d9aab86ce2028b25fa683d8fd96e9a6523686706e3f04a8e5696b42106b2e66ffd413f5d0a37f8e693f6e5f7d79858d29755a920cbcdabe6
   languageName: node
   linkType: hard
 
@@ -10000,7 +10018,7 @@ __metadata:
     "@chromatic-com/storybook": 5.6.0
     "@eslint/js": ^10.0.1
     "@storybook/addon-a11y": 10.6.9
-    "@storybook/addon-docs": 10.6.9
+    "@storybook/addon-docs": 10.6.10
     "@storybook/addon-links": 10.6.9
     "@storybook/react-vite": 10.6.9
     "@swc/core": 1.16.22
