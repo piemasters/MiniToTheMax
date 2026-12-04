@@ -3463,15 +3463,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/builder-vite@npm:10.6.9":
-  version: 10.6.9
-  resolution: "@storybook/builder-vite@npm:10.6.9"
+"@storybook/builder-vite@npm:10.6.10":
+  version: 10.6.10
+  resolution: "@storybook/builder-vite@npm:10.6.10"
   dependencies:
     ts-dedent: ^2.0.0
   peerDependencies:
-    storybook: ^10.6.9
+    storybook: ^10.6.10
     vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
-  checksum: 62a74f0ac27bfea76048fbc201782823d9038bacf8da4e635ad2be4528b7174f0f41ecaaccc8654f0a8f76a2939bb0693014023adda75ba95ef091ebed8532da
+  checksum: 606495f7eaa0b2f0b9bece6654c7798d22c480f06be7e027e531657d1b4e105f75936cc083ee55fc04a68f5aab5f3a1b648c15c94853da36bdd8a841ad3e7ac9
   languageName: node
   linkType: hard
 
@@ -3489,6 +3489,24 @@ __metadata:
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
   checksum: 0a92288fccc307e70b6852e266501252fa9bba8450eaffb55be7923bfd9e92723f0139a84e40a300f3fe3a12fd143e5cd272d1eb1e45a55056b8a8ab6da7bbfa
+  languageName: node
+  linkType: hard
+
+"@storybook/react-dom-shim@npm:10.6.10":
+  version: 10.6.10
+  resolution: "@storybook/react-dom-shim@npm:10.6.10"
+  peerDependencies:
+    "@types/react": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+    "@types/react-dom": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+    react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
+    storybook: ^10.6.10
+  peerDependenciesMeta:
+    "@types/react":
+      optional: true
+    "@types/react-dom":
+      optional: true
+  checksum: abcc6a16b8e0ace9d9aab86ce2028b25fa683d8fd96e9a6523686706e3f04a8e5696b42106b2e66ffd413f5d0a37f8e693f6e5f7d79858d29755a920cbcdabe6
   languageName: node
   linkType: hard
 
@@ -3510,14 +3528,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/react-vite@npm:10.6.9":
-  version: 10.6.9
-  resolution: "@storybook/react-vite@npm:10.6.9"
+"@storybook/react-vite@npm:10.6.10":
+  version: 10.6.10
+  resolution: "@storybook/react-vite@npm:10.6.10"
   dependencies:
     "@joshwooding/vite-plugin-react-docgen-typescript": ^0.7.0
     "@rollup/pluginutils": ^5.0.2
-    "@storybook/builder-vite": 10.6.9
-    "@storybook/react": 10.6.9
+    "@storybook/builder-vite": 10.6.10
+    "@storybook/react": 10.6.10
     empathic: ^2.0.0
     magic-string: ^1.1.0
     react-docgen: ^8.0.2
@@ -3526,22 +3544,22 @@ __metadata:
   peerDependencies:
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    storybook: ^10.6.9
+    storybook: ^10.6.10
     typescript: ">= 4.9.x"
     vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 90f708b786c049cf27a0030c9decc13d0fb1486e90c89d63bb18b9272e1da4266e525d3baa839f18c0b36699de32d921252f2e842399801e53d2015746efb3a0
+  checksum: 437756610474a82d22fc0473bd0c372c57f7ef5e2b6ccf82d34df9dd932f4d9ca577d37b6b27a77498be08a99fbd4da99604b5ab4055ec1ae5484d910f1c576b
   languageName: node
   linkType: hard
 
-"@storybook/react@npm:10.6.9":
-  version: 10.6.9
-  resolution: "@storybook/react@npm:10.6.9"
+"@storybook/react@npm:10.6.10":
+  version: 10.6.10
+  resolution: "@storybook/react@npm:10.6.10"
   dependencies:
     "@storybook/global": ^5.0.0
-    "@storybook/react-dom-shim": 10.6.9
+    "@storybook/react-dom-shim": 10.6.10
     react-docgen: ^8.0.2
     react-docgen-typescript: ^2.2.2
   peerDependencies:
@@ -3549,7 +3567,7 @@ __metadata:
     "@types/react-dom": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
     react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    storybook: ^10.6.9
+    storybook: ^10.6.10
     typescript: ">= 4.9.x"
   peerDependenciesMeta:
     "@types/react":
@@ -3558,7 +3576,7 @@ __metadata:
       optional: true
     typescript:
       optional: true
-  checksum: 4009e0fe37086f78ccae79eb661cd5bd0a7d22f5657e1b1dea22891cc04368355fbdce8ded2b6131d45eab157e13a4f5130ed8c5010fb356601312bd5622cbba
+  checksum: ec6fab74a8feda28494063d8b0455413915c2951925277c1cb99e9403d7e134df1c42d8f07fe80a7f42d86edcca1ee168b27a7683ffc022f429cf94305791a94
   languageName: node
   linkType: hard
 
@@ -10002,7 +10020,7 @@ __metadata:
     "@storybook/addon-a11y": 10.6.9
     "@storybook/addon-docs": 10.6.9
     "@storybook/addon-links": 10.6.9
-    "@storybook/react-vite": 10.6.9
+    "@storybook/react-vite": 10.6.10
     "@swc/core": 1.16.22
     "@swc/jest": 0.2.39
     "@tailwindcss/postcss": 4.3.5
