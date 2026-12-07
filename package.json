@@ -32,7 +32,7 @@
     "@astrojs/react": "7.1.9",
     "@astrojs/sitemap": "3.7.6",
     "@tailwindcss/vite": "4.3.5",
-    "astro": "7.4.13",
+    "astro": "7.4.14",
     "disqus-react": "1.1.7",
     "lodash.kebabcase": "4.1.1",
     "photoswipe": "5.4.4",
