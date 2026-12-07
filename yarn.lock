@@ -256,13 +256,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@astrojs/sitemap@npm:3.7.6":
-  version: 3.7.6
-  resolution: "@astrojs/sitemap@npm:3.7.6"
+"@astrojs/sitemap@npm:3.7.7":
+  version: 3.7.7
+  resolution: "@astrojs/sitemap@npm:3.7.7"
   dependencies:
     sitemap: ^10.0.0
     zod: ^4.6.7
-  checksum: 9f29f7e65433604af6b7371a810ea20c2de5776abaf14d40df0c2872dd54c42e08305ab81ce5e8283d800ea9f16ec9b1b37f2d031199d0d5182866852710e007
+  checksum: 052ca6bc1f0156e2f2f2abb352138d153f6094c9a0d113b59473494607fab16889f2ab8af6c5ddb6052be6a3681186c37178cdffbf22d9ae6e6f18eb22730096
   languageName: node
   linkType: hard
 
@@ -9996,7 +9996,7 @@ __metadata:
   dependencies:
     "@astrojs/mdx": 8.1.6
     "@astrojs/react": 7.1.9
-    "@astrojs/sitemap": 3.7.6
+    "@astrojs/sitemap": 3.7.7
     "@chromatic-com/storybook": 5.6.0
     "@eslint/js": ^10.0.1
     "@storybook/addon-a11y": 10.6.9
