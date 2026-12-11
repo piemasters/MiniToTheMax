@@ -28,6 +28,10 @@ export const gloomspiteGitz = [
     link: '/showcase/gloomspite-gitz/da-red-gobbo/',
   },
   {
+    name: 'Da Red Gobbo',
+    link: '/showcase/gloomspite-gitz/da-red-gobbo-23/',
+  },
+  {
     name: 'Endless Spells',
   },
   {
