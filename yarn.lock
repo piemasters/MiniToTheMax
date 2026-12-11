@@ -3424,24 +3424,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/addon-docs@npm:10.6.9":
-  version: 10.6.9
-  resolution: "@storybook/addon-docs@npm:10.6.9"
+"@storybook/addon-docs@npm:11.0.3":
+  version: 11.0.3
+  resolution: "@storybook/addon-docs@npm:11.0.3"
   dependencies:
     "@mdx-js/react": ^3.0.0
     "@storybook/icons": ^2.0.2
-    "@storybook/react-dom-shim": 10.6.9
-    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    ts-dedent: ^2.0.0
+    react: ^18.0.0 || ^19.0.0
+    react-dom: ^18.0.0 || ^19.0.0
     unplugin: ^2.3.5
   peerDependencies:
-    "@types/react": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    storybook: ^10.6.9
+    "@types/react": ^18.0.0 || ^19.0.0
+    storybook: ^11.0.3
   peerDependenciesMeta:
     "@types/react":
       optional: true
-  checksum: c4f7f646b99b2ce81753a3f5b4394dd2b5981cad1980e291f5c17ef8da5aaa6875b94cf4fb5d641ff64e29f235db83d26fb03ca6ee31bb8040f335adb6dc1cbf
+  checksum: 64f76c83e7fea79172b9a6bf1c962e0534da5a87e908e171912c4c51ae147c0fb64fe5d6519f3afdd5c50b359a1afead0e7519e28ef0b8a0f417c5fa82055de2
   languageName: node
   linkType: hard
 
@@ -10000,7 +9998,7 @@ __metadata:
     "@chromatic-com/storybook": 5.6.0
     "@eslint/js": ^10.0.1
     "@storybook/addon-a11y": 10.6.9
-    "@storybook/addon-docs": 10.6.9
+    "@storybook/addon-docs": 11.0.3
     "@storybook/addon-links": 10.6.9
     "@storybook/react-vite": 10.6.9
     "@swc/core": 1.16.22
@@ -11034,7 +11032,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-dom@npm:19.3.1":
+"react-dom@npm:19.3.1, react-dom@npm:^18.0.0 || ^19.0.0":
   version: 19.3.1
   resolution: "react-dom@npm:19.3.1"
   dependencies:
@@ -11042,17 +11040,6 @@ __metadata:
   peerDependencies:
     react: ^19.3.1
   checksum: f00ab3c46a938720e66850f211cbbc37db4eda120210f468e3f728a1cd40d28e2a7bb6f3fd8b68099a1138ba45c474c9efa3c3ee4154194aff983c9f80f6cf81
-  languageName: node
-  linkType: hard
-
-"react-dom@npm:^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0":
-  version: 19.2.0
-  resolution: "react-dom@npm:19.2.0"
-  dependencies:
-    scheduler: ^0.27.0
-  peerDependencies:
-    react: ^19.2.0
-  checksum: b6ec952f68a29dcc847143ad48974477e1d3b95cb0a6e0039dd93c7fe64d0ef51f2ca09a19c5eb892ba625ba88c4bcc6f8bc3bdd1c33ccc3f6f17acabbb4882f
   languageName: node
   linkType: hard
 
@@ -11080,17 +11067,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react@npm:19.3.1":
+"react@npm:19.3.1, react@npm:^18.0.0 || ^19.0.0":
   version: 19.3.1
   resolution: "react@npm:19.3.1"
   checksum: 08dc4ff4bf67184da3bc91ec89a03e6526479400270f7bbfd79b4ef36245a341a0861d0ce5e31443b6b9d17dd1006d95555e5d1ebf0c53a5f529947dc3c74dfb
-  languageName: node
-  linkType: hard
-
-"react@npm:^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0":
-  version: 19.2.0
-  resolution: "react@npm:19.2.0"
-  checksum: 33dd01bf699e1c5040eb249e0f552519adf7ee90b98c49d702a50bf23af6852ea46023a5f7f93966ab10acd7a45428fa0f193c686ecdaa7a75a03886e53ec3fe
   languageName: node
   linkType: hard
 
@@ -11557,13 +11537,6 @@ __metadata:
   dependencies:
     xmlchars: ^2.2.0
   checksum: d3fa3e2aaf6c65ed52ee993aff1891fc47d5e47d515164b5449cbf5da2cbdc396137e55590472e64c5c436c14ae64a8a03c29b9e7389fc6f14035cf4e982ef3b
-  languageName: node
-  linkType: hard
-
-"scheduler@npm:^0.27.0":
-  version: 0.27.0
-  resolution: "scheduler@npm:0.27.0"
-  checksum: 92644ead0a9443e20f9d24132fe93675b156209b9eeb35ea245f8a86768d0cc0fcca56f341eeef21d9b6dd8e72d6d5e260eb5a41d34b05cd605dd45a29f572ef
   languageName: node
   linkType: hard
 
