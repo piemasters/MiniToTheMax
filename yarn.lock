@@ -170,6 +170,22 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@astrojs/internal-helpers@npm:^0.14.0":
+  version: 0.14.0
+  resolution: "@astrojs/internal-helpers@npm:0.14.0"
+  dependencies:
+    "@types/hast": ^3.0.5
+    "@types/mdast": ^4.0.4
+    picomatch: ^4.0.7
+    retext-smartypants: ^6.2.0
+    shiki: ^4.6.0
+    smol-toml: ^1.9.1
+    unified: ^11.0.5
+    yaml: ^2.9.1
+  checksum: 8b4cc88397e29a681742b838791dfe4778f91318dfd8e4290fd5911d6b8012dac17793a4b7954b2c66af36bc6c6133eb2f9cd0bafa2b3d10588bfaaf54886661
+  languageName: node
+  linkType: hard
+
 "@astrojs/markdown-satteri@npm:^0.4.10":
   version: 0.4.10
   resolution: "@astrojs/markdown-satteri@npm:0.4.10"
@@ -182,21 +198,33 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@astrojs/mdx@npm:8.1.6":
-  version: 8.1.6
-  resolution: "@astrojs/mdx@npm:8.1.6"
+"@astrojs/markdown-satteri@npm:^0.5.0":
+  version: 0.5.0
+  resolution: "@astrojs/markdown-satteri@npm:0.5.0"
   dependencies:
-    "@astrojs/internal-helpers": ^0.13.2
-    "@astrojs/markdown-satteri": ^0.4.10
-    es-module-lexer: ^3.0.4
+    "@astrojs/internal-helpers": ^0.14.0
+    "@astrojs/prism": ^4.1.2
+    github-slugger: ^2.0.0
+    satteri: ^0.11.7
+  checksum: 71f1e96bd5bdd881af785a6d21accfb8bdeece71adc5afbe651bb2516a20de515ba8a0a3b380456ed5afd4724a8de30f839fe566f8b53bd90968387dc6d97b13
+  languageName: node
+  linkType: hard
+
+"@astrojs/mdx@npm:8.2.0":
+  version: 8.2.0
+  resolution: "@astrojs/mdx@npm:8.2.0"
+  dependencies:
+    "@astrojs/internal-helpers": ^0.14.0
+    "@astrojs/markdown-satteri": ^0.5.0
+    es-module-lexer: ^3.0.5
   peerDependencies:
     "@astrojs/markdown-remark": ^7.3.0
-    "@astrojs/markdown-satteri": ^0.4.0
-    astro: ^7.2.10
+    "@astrojs/markdown-satteri": ^0.5.0
+    astro: ^7.5.0
   peerDependenciesMeta:
     "@astrojs/markdown-remark":
       optional: true
-  checksum: 4db83ed1fb5bf804baeeb857e8262df3365a117d691bedf0261a9a312c0064c645541dd8fa1f0246bf6d50e11d999ef986296ab35b388f064232193a838cea88
+  checksum: 3f8fe21538ca324da0feacec59000e6664f6429c55a30660c56233251d9bf2b2db511bebd3699e713a0226b652ce357314acce0a31809c1f320150bf2d045bee
   languageName: node
   linkType: hard
 
@@ -6858,6 +6886,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"es-module-lexer@npm:^3.0.5":
+  version: 3.0.6
+  resolution: "es-module-lexer@npm:3.0.6"
+  checksum: 06c92df8f84610abe27c47445ee5c2c956aafc55a7d2b587ec958b4539a7ac0d264939553b7f58f3a11984bf4e7a022d4004584b49c7141b1c71dfa7bd0a3d42
+  languageName: node
+  linkType: hard
+
 "es-object-atoms@npm:^1.0.0, es-object-atoms@npm:^1.1.1":
   version: 1.1.1
   resolution: "es-object-atoms@npm:1.1.1"
@@ -9994,7 +10029,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "minitothemax@workspace:."
   dependencies:
-    "@astrojs/mdx": 8.1.6
+    "@astrojs/mdx": 8.2.0
     "@astrojs/react": 7.1.9
     "@astrojs/sitemap": 3.7.6
     "@chromatic-com/storybook": 5.6.0
@@ -11498,7 +11533,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"satteri@npm:^0.11.6":
+"satteri@npm:^0.11.6, satteri@npm:^0.11.7":
   version: 0.11.7
   resolution: "satteri@npm:0.11.7"
   dependencies:
