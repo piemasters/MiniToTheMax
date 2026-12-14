@@ -28,7 +28,7 @@
     "build-storybook": "storybook build"
   },
   "dependencies": {
-    "@astrojs/mdx": "8.1.6",
+    "@astrojs/mdx": "8.2.0",
     "@astrojs/react": "7.1.9",
     "@astrojs/sitemap": "3.7.6",
     "@tailwindcss/vite": "4.3.5",
