@@ -7728,14 +7728,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:14.0.6":
-  version: 14.0.6
-  resolution: "glob@npm:14.0.6"
+"glob@npm:15.0.3":
+  version: 15.0.3
+  resolution: "glob@npm:15.0.3"
   dependencies:
-    minimatch: ^11.0.5
-    minipass: ^7.1.3
-    path-scurry: ^3.0.0
-  checksum: 455163cd38c758ff11479fd8c920df5cf979f8aea12cfd60510e05cc6fbe66b2515ccd2732d8a6d575dee215ad031040f70744fa0b570641c0bc0d20f9b10325
+    minimatch: ^11.0.12
+    path-scurry: ^4.1.0
+  checksum: 9d53a2080c092ebc3e5a6b44bfe08e84d41fb4bdafa8cea42ff93a5e5f0cf1fac0408b294cf7fe03e0822b3cf910a078ca63b504a1ffdcae3232ba8f9df35b04
   languageName: node
   linkType: hard
 
@@ -9881,6 +9880,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"minimatch@npm:^11.0.12":
+  version: 11.0.13
+  resolution: "minimatch@npm:11.0.13"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": ^1.1.0
+    brace-expansion: ^5.0.12
+  checksum: 254ce06890b6aa00aeeaefae088bfc257ef3b7ad61070c7f07344fdfce3297fa57ca8514b7469996cf393664a4bb0ef4215c2795ef634ebe6a7a9f82b2453eb3
+  languageName: node
+  linkType: hard
+
 "minimatch@npm:^11.0.5":
   version: 11.0.8
   resolution: "minimatch@npm:11.0.8"
@@ -10026,7 +10035,7 @@ __metadata:
     eslint-plugin-react: 7.37.5
     eslint-plugin-storybook: 10.6.9
     fs-extra: 11.4.1
-    glob: 14.0.6
+    glob: 15.0.3
     globals: 17.14.0
     identity-obj-proxy: 3.0.0
     jest: 30.5.2
@@ -10699,13 +10708,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "path-scurry@npm:3.0.0"
-  dependencies:
-    lru-cache: ^11.0.0
-    minipass: ^7.1.2
-  checksum: 5d40f72e16f8832e0e67c868facd4e1c28b2bc974f422d1da8d05e4350d22518a365e41da26f66266ee5d8e8778c0f10d2b1e5ab7c0af8206fb5d864f974afbd
+"path-scurry@npm:^4.1.0":
+  version: 4.1.2
+  resolution: "path-scurry@npm:4.1.2"
+  checksum: 13bcc406215b4d30d257163efdfb43d2d27931821e507389ac1a3b65fa5828226531bd0db609b74bf4a7ee09945504d7f32a53ce2fad3fb357eede4f45c2422e
   languageName: node
   linkType: hard
 
