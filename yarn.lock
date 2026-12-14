@@ -4227,7 +4227,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:26.6.11, @types/node@npm:^22.0.0 || ^24.0.0 || ^26.0.0":
+"@types/node@npm:26.6.12":
+  version: 26.6.12
+  resolution: "@types/node@npm:26.6.12"
+  dependencies:
+    undici-types: ~8.9.0
+  checksum: 8a60fb9ef2cc2eb47770f5529bfdf13287641417ef86f21162cf98bda8b98558684ac327522ec93647bab6545655587f994bae46b5c4c9359a84e42bf724586a
+  languageName: node
+  linkType: hard
+
+"@types/node@npm:^22.0.0 || ^24.0.0 || ^26.0.0":
   version: 26.6.11
   resolution: "@types/node@npm:26.6.11"
   dependencies:
@@ -10012,7 +10021,7 @@ __metadata:
     "@testing-library/react": 16.3.3
     "@types/jest": 30.0.0
     "@types/lodash.kebabcase": 4.1.9
-    "@types/node": 26.6.11
+    "@types/node": 26.6.12
     "@types/react": 19.3.3
     "@types/react-dom": 19.3.0
     "@typescript/native": "npm:typescript@7.0.2"
