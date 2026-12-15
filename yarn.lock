@@ -3445,21 +3445,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/addon-links@npm:10.6.9":
-  version: 10.6.9
-  resolution: "@storybook/addon-links@npm:10.6.9"
-  dependencies:
-    "@storybook/global": ^5.0.0
+"@storybook/addon-links@npm:11.0.5":
+  version: 11.0.5
+  resolution: "@storybook/addon-links@npm:11.0.5"
   peerDependencies:
-    "@types/react": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    storybook: ^10.6.9
+    "@types/react": ^18.0.0 || ^19.0.0
+    react: ^18.0.0 || ^19.0.0
+    storybook: ^11.0.5
   peerDependenciesMeta:
     "@types/react":
       optional: true
     react:
       optional: true
-  checksum: fb13a519244af3ea8c984f042abe4210e09264e145b475193f1031304559870d6834cfbe55575197b07b52414e2c8f8635ba2c957542c1cce4a4a1298dc1aafd
+  checksum: 7f3cffb49ac56a5dd59dfd5f8155a4a409355b8f382d4bbd4f334daa8186d62e0a4ee217e475640be72b0a5e05456a49fca620444713f5104daf49fc49a8822b
   languageName: node
   linkType: hard
 
@@ -10001,7 +9999,7 @@ __metadata:
     "@eslint/js": ^10.0.1
     "@storybook/addon-a11y": 10.6.9
     "@storybook/addon-docs": 10.6.9
-    "@storybook/addon-links": 10.6.9
+    "@storybook/addon-links": 11.0.5
     "@storybook/react-vite": 10.6.9
     "@swc/core": 1.16.22
     "@swc/jest": 0.2.39
