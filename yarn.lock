@@ -7048,15 +7048,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-storybook@npm:10.6.9":
-  version: 10.6.9
-  resolution: "eslint-plugin-storybook@npm:10.6.9"
+"eslint-plugin-storybook@npm:11.0.5":
+  version: 11.0.5
+  resolution: "eslint-plugin-storybook@npm:11.0.5"
   dependencies:
     "@typescript-eslint/types": ^8.60.0
     "@typescript-eslint/utils": ^8.60.0
   peerDependencies:
     eslint: ">=8"
-  checksum: 18d8545669f67ad6c91d4757c04d22ec3ced98aba47e4cbca558753b5941336450fe6ed87e31552f53e2e53b61407029f3dbf91037048229c5ceaea6c9a79c54
+  checksum: 9d3e408978327d580a5ff0fb66d248e51c3aa89e9956d8402c1326684ba617067518833e63331b80e9efecb3bd7d4d7ae3f0477c0a4ca82612b99762ea11def9
   languageName: node
   linkType: hard
 
@@ -10024,7 +10024,7 @@ __metadata:
     eslint: 10.16.0
     eslint-config-prettier: 10.1.9
     eslint-plugin-react: 7.37.5
-    eslint-plugin-storybook: 10.6.9
+    eslint-plugin-storybook: 11.0.5
     fs-extra: 11.4.1
     glob: 14.0.6
     globals: 17.14.0
