@@ -3412,15 +3412,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/addon-a11y@npm:10.6.9":
-  version: 10.6.9
-  resolution: "@storybook/addon-a11y@npm:10.6.9"
+"@storybook/addon-a11y@npm:11.0.5":
+  version: 11.0.5
+  resolution: "@storybook/addon-a11y@npm:11.0.5"
   dependencies:
-    "@storybook/global": ^5.0.0
     axe-core: ^4.2.0
   peerDependencies:
-    storybook: ^10.6.9
-  checksum: 17fa68512331820f6af33b2179608646542ddae6b48bd6966b98fcd35f036e3de81f2e681515f893d63c7843a2da2188e809980e16f82b658d4ed935c1a1935e
+    storybook: ^11.0.5
+  checksum: 4e3f403bf74ba745a14d520511a336ff9f64bcf1e5bed8600a26ea52df37371de282b45cdb478603f59ef68d5c2b49eb449677e6ccccc27f56c370015bb7fd6c
   languageName: node
   linkType: hard
 
@@ -9999,7 +9998,7 @@ __metadata:
     "@astrojs/sitemap": 3.7.6
     "@chromatic-com/storybook": 5.6.0
     "@eslint/js": ^10.0.1
-    "@storybook/addon-a11y": 10.6.9
+    "@storybook/addon-a11y": 11.0.5
     "@storybook/addon-docs": 10.6.9
     "@storybook/addon-links": 10.6.9
     "@storybook/react-vite": 10.6.9
