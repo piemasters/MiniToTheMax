@@ -16,6 +16,7 @@ const sections: Section[] = [
     items: [
       ['Grey Knights', [backlog.greyKnights]],
       ['Space Wolves', [backlog.spaceWolves, backlog.spaceWolvesPrimaris]],
+      ['Space Marines', [backlog.spaceMarines]],
       ['Orks', [backlog.orks]],
       ['Harlequins', [backlog.harlequins]],
       ['Chaos Space Marines', [backlog.chaosSpaceMarines]],
