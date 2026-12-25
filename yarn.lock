@@ -7802,10 +7802,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"globals@npm:17.14.0":
-  version: 17.14.0
-  resolution: "globals@npm:17.14.0"
-  checksum: dad7cb5959e5588c53e72b3519ccddbd9e0c95da5fad7e369e94da14e1ae58a6628ac48ce81347b0d1f6f30d6ee0cff69fa4be3d0649fbc68f6c84d7b1f391cd
+"globals@npm:17.15.1":
+  version: 17.15.1
+  resolution: "globals@npm:17.15.1"
+  checksum: 43558465d2181aa17c8a9c4e091595bf51ece7ade1838c6cd5ac00f7b57b3e94cd34851c14f593444db6337bdef8cc7f6994b5f418a34706e00e842e7a73cb18
   languageName: node
   linkType: hard
 
@@ -10027,7 +10027,7 @@ __metadata:
     eslint-plugin-storybook: 10.6.9
     fs-extra: 11.4.1
     glob: 14.0.6
-    globals: 17.14.0
+    globals: 17.15.1
     identity-obj-proxy: 3.0.0
     jest: 30.5.2
     jest-environment-jsdom: 30.5.2
