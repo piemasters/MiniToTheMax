@@ -827,17 +827,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@chromatic-com/storybook@npm:5.6.0":
-  version: 5.6.0
-  resolution: "@chromatic-com/storybook@npm:5.6.0"
+"@chromatic-com/storybook@npm:5.6.2":
+  version: 5.6.2
+  resolution: "@chromatic-com/storybook@npm:5.6.2"
   dependencies:
     "@neoconfetti/react": ^1.0.0
     chromatic: ^18.12.1
     jsonfile: ^6.1.0
     strip-ansi: ^7.1.0
   peerDependencies:
-    storybook: ^0.0.0-0 || ^10.1.0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0
-  checksum: 5129f755d4c54a666f942abafc8d28f48fc3efd30712fe46df8d40ca59e065f223970309760b88663f03c2b25472b55a1f1da6e65060f9a99868e97633d64361
+    storybook: ^0.0.0-0 || ^10.1.0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0 || ^11.1.0-0 || ^11.2.0-0 || ^11.5.0-0 || ^11.6.0-0
+  checksum: 046249db5c6f0a22362c7ea4ce0eaac10ca3f3a30e596986270d168c9108c419e4f439e891f7bd20940147dd38452b9c85c195f15d49bfc27effb382bbf19c08
   languageName: node
   linkType: hard
 
@@ -9997,7 +9997,7 @@ __metadata:
     "@astrojs/mdx": 8.1.6
     "@astrojs/react": 7.1.9
     "@astrojs/sitemap": 3.7.6
-    "@chromatic-com/storybook": 5.6.0
+    "@chromatic-com/storybook": 5.6.2
     "@eslint/js": ^10.0.1
     "@storybook/addon-a11y": 10.6.9
     "@storybook/addon-docs": 10.6.9
