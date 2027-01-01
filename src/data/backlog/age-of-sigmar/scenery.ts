@@ -8,6 +8,10 @@ export const sceneryAoS = [
     link: '/showcase/scenery/dungeons-and-lasers/',
   },
   {
+    name: 'Dungeons & Lasers Caves',
+    link: '/showcase/scenery/dungeons-and-lasers-caves/',
+  },
+  {
     name: 'Realm of Battle Boards',
     link: '/showcase/scenery/battle-boards/',
   },
